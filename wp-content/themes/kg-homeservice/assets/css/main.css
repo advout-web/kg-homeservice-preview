@@ -848,3 +848,131 @@ a { color: var(--accent); }
 html.is-shot .fv__grime, html.is-shot .fv__squeegee, html.is-shot .fv__glint { display: none !important; }
 html.is-shot .site-header { transform: none !important; }
 html.is-shot .page-hero__band::before { clip-path: inset(0 0 0 0) !important; transition: none !important; }
+
+/* =========================================================
+   v1.2：お電話・Instagram・QRコード・代表あいさつ・よくある質問
+   ========================================================= */
+
+/* お電話のボタン */
+.btn--tel { background: #fff; color: var(--ink); border: 1px solid var(--ink); }
+.btn--tel:hover { background: var(--ink); color: #fff; }
+.btn--tel .btn__label { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.2; font-family: var(--num); font-size: 19px; letter-spacing: .04em; }
+.btn--tel .btn__label small { font-family: var(--jp); font-size: 11px; font-weight: 700; letter-spacing: .06em; }
+.btn--block.btn--tel { justify-content: center; }
+.btn--insta { background: linear-gradient(45deg, #f09433, #dc2743 50%, #bc1888); color: #fff; }
+.btn--insta:hover { color: #fff; filter: brightness(.92); }
+
+/* ヘッダーのお電話番号 */
+.hd-tel { display: inline-flex; align-items: center; gap: 8px; margin-right: 6px; color: var(--ink); text-decoration: none; }
+.hd-tel .icon { width: 26px; height: 26px; color: var(--accent); }
+.hd-tel span { display: flex; flex-direction: column; line-height: 1.15; font-family: var(--num); font-weight: 700; font-size: 20px; letter-spacing: .03em; }
+.hd-tel small { font-family: var(--jp); font-size: 11px; font-weight: 700; color: var(--ink-2); letter-spacing: .06em; }
+.hd-tel:hover { color: var(--accent); }
+/* メニューが横に並ぶ幅では、ゆとりのある画面（1600px 以上）のときだけ番号を出す */
+@media (min-width: 1181px) and (max-width: 1599px) {
+	.hd-tel { display: none; }
+}
+.gnav__list a, .hd-btn, .hd-tel span { white-space: nowrap; }
+
+/* 公式LINE・公式Instagram の QR コード */
+@media (min-width: 961px) {
+	.cta-band__inner { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
+}
+.sns-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.sns-card { display: flex; flex-direction: column; align-items: center; text-align: center; background: #fff; color: var(--ink); padding: 24px 18px; }
+.sns-card__title { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mincho); font-weight: 600; font-size: 18px; }
+.sns-card__title .icon { width: 22px; height: 22px; }
+.sns-card--line .sns-card__title .icon { color: var(--line); }
+.sns-card--insta .sns-card__title .icon { color: #dc2743; }
+.sns-card__text { margin-top: 8px; font-size: 13px; line-height: 1.8; color: var(--ink-2); }
+.sns-card__qr { width: 132px; height: 132px; margin: 14px auto 6px; }
+.sns-card__id { font-family: var(--num); font-size: 13px; color: var(--ink-2); margin-bottom: 14px; word-break: break-all; }
+.sns-card .btn { margin-top: auto; min-height: 48px; padding: 10px 12px; font-size: 14px; letter-spacing: .02em; white-space: nowrap; }
+
+/* フッター・メニューの連絡先 */
+.site-footer__contact { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.site-footer__contact .icon--instagram { color: #f77fb0; }
+.site-footer__tel { display: inline-flex; align-items: center; gap: 8px; color: #fff; font-family: var(--num); font-weight: 700; font-size: 24px; letter-spacing: .04em; text-decoration: none; }
+.site-footer__tel .icon { width: 24px; height: 24px; color: var(--accent-light); }
+.site-footer__tel:hover { color: #fff; text-decoration: underline; }
+.drawer__insta { margin-top: 18px; text-align: center; }
+.drawer__insta a { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); font-weight: 700; text-decoration: none; }
+.drawer__insta .icon { width: 22px; height: 22px; color: #dc2743; }
+
+/* ご予約・お問い合わせページのお電話 */
+.form-page__tel { border: 1px solid var(--rule); padding: 24px; font-size: 15px; }
+.form-page__tel .btn { margin-top: 14px; }
+.form-page__side > * + * { margin-top: 20px; }
+
+/* 代表あいさつ */
+.greeting__inner { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 64px; align-items: center; }
+.greeting__photo img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 20%; }
+.greeting .sec-head { grid-template-columns: minmax(0, 1fr); margin-bottom: 32px; }
+.greeting__label { font-family: var(--num); font-weight: 700; font-size: 14px; color: var(--accent); letter-spacing: .1em; margin-bottom: 14px; }
+.greeting__title { font-family: var(--mincho); font-weight: 600; font-size: clamp(24px, 2.8vw, 34px); line-height: 1.55; margin-bottom: 28px; }
+.greeting__text p { font-size: 16px; line-height: 2.1; color: var(--ink-2); }
+.greeting__text p + p { margin-top: 1.2em; }
+.greeting__sign { margin: 28px 0; font-family: var(--mincho); font-weight: 600; font-size: 22px; letter-spacing: .1em; }
+.greeting__sign span { display: block; font-size: 14px; color: var(--ink-2); letter-spacing: .06em; }
+.greeting--page + .about-guarantee { padding-top: 80px; }
+
+/* よくある質問 */
+.faq { border-top: 1px solid var(--ink); }
+.faq__item { border-bottom: 1px solid var(--rule); }
+.faq__q { display: flex; align-items: flex-start; gap: 16px; padding: 22px 44px 22px 4px; position: relative; cursor: pointer; list-style: none; font-weight: 700; font-size: 16px; line-height: 1.7; }
+.faq__q::-webkit-details-marker { display: none; }
+.faq__q::after { content: ""; position: absolute; right: 10px; top: 30px; width: 10px; height: 10px; border-right: 2px solid var(--ink); border-bottom: 2px solid var(--ink); transform: rotate(45deg); transition: transform .25s var(--ease-out); }
+.faq__item[open] .faq__q::after { transform: translateY(5px) rotate(-135deg); }
+.faq__q:hover .faq__q-text { color: var(--accent); }
+.faq__mark { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; background: var(--accent); color: #fff; font-family: var(--num); font-weight: 700; font-size: 15px; }
+.faq__mark--a { background: #fff; color: var(--accent); border: 1px solid var(--accent); }
+.faq__a { display: flex; align-items: flex-start; gap: 16px; padding: 0 4px 24px; }
+.faq__a p { padding-top: 2px; font-size: 15px; line-height: 1.9; color: var(--ink-2); }
+.faq-sec .sec-head { grid-template-columns: minmax(0, 1fr); }
+.faq-sec .sec-head__lead { text-align: left; }
+.svc-faq { margin-top: 48px; }
+.svc-faq__title { font-family: var(--mincho); font-weight: 600; font-size: 22px; margin-bottom: 18px; }
+
+/* お知らせ・ブログ：Google のお店の情報へ */
+.news__google { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; margin-top: 48px; padding: 24px 28px; background: #fff; border: 1px solid var(--rule); }
+.news__google p { font-size: 15px; color: var(--ink-2); }
+
+/* 対応エリア（4市） */
+.area-local__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+@media (max-width: 960px) {
+	.greeting__inner { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+	.greeting__photo { max-width: 360px; }
+}
+@media (max-width: 768px) {
+	.sp-bar { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; padding-left: 6px; padding-right: 6px; }
+	.sp-bar__btn { gap: 5px; font-size: 14px; letter-spacing: 0; }
+	.sp-bar__btn .icon { width: 18px; height: 18px; }
+	.sp-bar__btn--tel { background: var(--ink); }
+	.fv .cta-buttons .btn--tel { justify-content: center; }
+	.sns-card__qr { display: none; }
+	.sns-card { padding: 20px 14px; }
+	.sns-card__text { font-size: 12px; }
+	.faq__q { font-size: 15px; gap: 12px; }
+	.faq__a { gap: 12px; }
+	.news__google { padding: 20px; }
+	.news__google .btn { width: 100%; }
+	.area-local__grid { grid-template-columns: minmax(0, 1fr); }
+	.greeting__sign { font-size: 20px; }
+}
+.greeting .sec-head__title { font-size: clamp(24px, 2.5vw, 34px); }
+@media (max-width: 768px) {
+	.greeting .sec-head__title, .greeting__title { font-size: 19px; letter-spacing: .02em; }
+}
+@media (max-width: 768px) {
+	.sns-cards { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+	.sns-card { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4px 12px; text-align: left; }
+	.sns-card__title { grid-column: 1; }
+	.sns-card__text { display: none; }
+	.sns-card__id { grid-column: 1; margin: 0; }
+	.sns-card .btn { grid-column: 2; grid-row: 1 / span 2; width: auto; margin: 0; }
+	.sns-card__title { font-size: 16px; white-space: nowrap; }
+	.sns-card__id { font-size: 12px; word-break: normal; overflow-wrap: anywhere; }
+	.sns-card .btn { font-size: 13px; padding: 8px 12px; min-height: 44px; }
+}
+.cta-band__title { font-size: clamp(24px, 2.4vw, 34px); }

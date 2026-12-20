@@ -55,3 +55,5 @@ body{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;color:var
 .sn2{--sr:2px;padding-top:0}.sd a{border-radius:4px 0 0 4px}
 
 .sv{--sr:2px;background:#eef3f3}.sv h3{font-family:var(--m);font-weight:600}.sv__y b,.bk__l b{font-family:var(--m);font-weight:600}.bk{--sr:2px;background:linear-gradient(120deg,#0b6a86,#16323a,#0b6a86) 0/240% 100%;color:#fff;animation:sxg 14s ease-in-out infinite alternate}
+
+.mn__note .off{margin-bottom:8px;--sr:2px;font-size:1rem}

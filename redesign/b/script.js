@@ -1,0 +1,9 @@
+(()=>{const d=document,D=JSON.parse(d.getElementById('kg').textContent),$=i=>d.getElementById(i),rm=[...d.querySelectorAll('.rm')],tray=$('tray'),y=n=>n.toLocaleString('en-US');let shown=0,raf;
+// 選んだ部屋から、いちばん安い組み合わせ（セット・お風呂＋追い焚きの割引）を探す
+const best=sel=>{const alone=a=>a.reduce((t,k)=>t+D.p[k],0)-(a.includes('bathroom')&&a.includes('oidaki')?5000:0);let b={p:alone(sel),q:sel,l:sel.includes('bathroom')&&sel.includes('oidaki')?['お風呂＋追い焚き']:[]};for(const s of D.sets){if(!s.r.every(k=>sel.includes(k)))continue;const rest=sel.filter(k=>!s.r.includes(k)),p=s.p+alone(rest);if(p<b.p){const[id,...x]=s.q.split('&');b={p,q:[id,...rest],x:x.join('&'),l:[s.n,...(rest.includes('bathroom')&&rest.includes('oidaki')?['お風呂＋追い焚き']:[])]}}}b.full=sel.reduce((t,k)=>t+D.p[k],0);return b};
+const num=to=>{cancelAnimationFrame(raf);const from=shown,s=performance.now();shown=to;if(KG.calm){$('trayP').textContent=y(to);return}const f=t=>{const k=Math.min(1,(t-s)/420);$('trayP').textContent=y(Math.round(from+(to-from)*(1-Math.pow(1-k,3))));if(k<1)raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f)};
+const draw=()=>{const sel=rm.filter(r=>r.getAttribute('aria-pressed')==='true').map(r=>r.dataset.k);tray.classList.toggle('is-on',!!sel.length);d.body.classList.toggle('is-hint',!sel.length);
+if(!sel.length){$('trayT').textContent='まだ部屋が選ばれていません。気になる部屋をタップしてください。';$('trayS').textContent='選ばずに予約画面へ進むこともできます。';$('trayB').href=D.base.split('?')[0];num(0);return}
+const b=best(sel);$('trayT').textContent=sel.map(k=>D.n[k]).join('・');$('trayS').textContent=b.full>b.p?`${b.l.join('と')}の割引で ${y(b.full-b.p)}円お得`:'';$('trayB').href=D.base+b.q.join(',')+(b.x?'&'+b.x:'');num(b.p)};
+rm.forEach(r=>r.addEventListener('click',()=>{r.setAttribute('aria-pressed',r.getAttribute('aria-pressed')!=='true');draw()}));draw();window.KGbest=best;
+})();

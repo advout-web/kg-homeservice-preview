@@ -57,3 +57,8 @@ body{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;color:var
 .sv{--sr:2px;background:#eef3f3}.sv h3{font-family:var(--m);font-weight:600}.sv__y b,.bk__l b{font-family:var(--m);font-weight:600}.bk{--sr:2px;background:linear-gradient(120deg,#0b6a86,#16323a,#0b6a86) 0/240% 100%;color:#fff;animation:sxg 14s ease-in-out infinite alternate}
 
 .mn__note .off{margin-bottom:8px;--sr:2px;font-size:1rem}
+
+.fv .ap{--ar:2px;position:relative;margin-top:-34px;border-width:1px;box-shadow:0 10px 30px #0c24331f}.ap__h strong,.ap__p b{font-family:var(--m);font-weight:600}.af h4,.af__q td{font-family:var(--m)}@media(max-width:600px){.fv__win{height:28svh;min-height:206px}.fv .ap{margin-top:-6px}.fv__hint{display:none}.fv__sq{top:48%}}
+
+@media(min-width:1001px){.fv__win{height:min(50svh,560px);min-height:340px}.fv .ap{padding:14px 20px}.fv .ap .off{margin-top:8px}}
+@media(max-width:360px){.fv__c{font-size:1.95rem!important;letter-spacing:.02em!important;white-space:nowrap}}

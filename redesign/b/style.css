@@ -43,3 +43,6 @@ body{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans",s
 .wy{gap:10px;margin-top:22px}.wy article{padding:12px 11px 14px;border-radius:16px;gap:6px}.wy img{height:84px}.wy .is-top{grid-template-columns:44% 1fr;gap:12px}.wy .is-top img{height:130px}.wy__k{font-size:.82rem}.wy__k b{font-size:1.9rem}.wy h3{font-size:.94rem}.wy div>p:last-child{font-size:.78rem}.ac__i{flex-direction:column;gap:0}.qt{width:100%;justify-content:space-between;padding:5px 16px}.ac__h{font-size:.94rem}.fl{grid-template-columns:1fr}.fl li{display:grid;grid-template-columns:108px 1fr;gap:0 14px}.fl img{grid-row:1/3;height:100px}.fl h3{margin:0}.contact__in{grid-template-columns:1fr}.contact__in>img{width:60%;margin:0 auto -44px}}
 
 @media(min-width:601px) and (max-width:1000px){.oi svg{max-width:420px;margin-inline:auto}}
+
+.sn2{--sr:14px;background:#5d6b73}.sn2 a{border:3px solid var(--ink)}
+@media(max-width:600px){.sn2 a{padding:5px 5px;gap:6px;font-size:.62rem;border-width:2px}.sn2__i{width:30px;height:30px}}@media(max-width:360px){.sn2 a{font-size:.56rem;gap:4px}.sn2__i{width:24px;height:24px}}

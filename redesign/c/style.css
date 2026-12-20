@@ -42,3 +42,5 @@ body{font-family:"LINE Seed JP","Hiragino Sans","Yu Gothic",sans-serif;color:var
 .wrs>*{min-width:0}@media(max-width:360px){.wr{padding-inline:7px}.wr__t{font-size:.9rem}.wr__b{padding:5px 5px 5px 7px}.wr__b em{padding:.6em .4em;font-size:.74rem}.wr__b b{font-size:.94rem}}
 
 .sn2{--sr:18px;padding-top:0}
+
+.sv{--sr:18px;background:#eef6fa}.sv h3{font-weight:800}.is-book:hover{background:var(--ye);color:var(--ink);filter:none!important}.bk{--sr:18px;background:repeating-linear-gradient(115deg,#0075b8 0 60px,#0a7cc0 60px 120px);background-size:132.4px 100%;color:#fff;animation:bkc 5s linear infinite}@keyframes bkc{to{background-position:132.4px 0}}.bk__l a{font-weight:800}

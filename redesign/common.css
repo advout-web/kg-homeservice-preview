@@ -84,3 +84,4 @@ a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;paddi
 .fv__c .sp:first-child i:first-child{margin-left:-.46em}
 .fv__c .sp:first-child i:nth-child(6){margin-right:-.4em}
 @media(min-width:1331px){.hd__nav a{white-space:nowrap}}
+.sv--rangehood h3{word-break:keep-all}

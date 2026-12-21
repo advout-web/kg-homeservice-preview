@@ -22,7 +22,7 @@ a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;paddi
 .hd__nav ul{display:flex;gap:1.5em;font-size:.88rem;font-weight:700}.hd__nav a{text-decoration:none}.hd__nav li a{padding:.8em 0;display:block;background:linear-gradient(currentColor,currentColor) 0 78%/0 1px no-repeat;transition:background-size .35s}.hd__nav li a:hover{background-size:100% 1px}
 .hd__nav{display:flex;align-items:center;gap:24px}.hd__tel a{font-weight:700;font-size:1.1rem;line-height:1.2;display:block}.hd__tel small{display:block;font-size:.68rem}
 .hd .btn{font-size:.88rem;min-height:44px;padding-inline:1.1em}.hd__menu{display:none}
-@media(max-width:1180px){.hd__nav{position:fixed;inset:64px 0 0;z-index:60;background:var(--hd,#fff);flex-direction:column;align-items:flex-start;padding:24px;visibility:hidden;opacity:0;transform:translateY(-10px);transition:.3s;overflow:auto}.hd__nav ul{flex-direction:column;gap:0;width:100%;font-size:1.06rem}.hd__nav li{border-bottom:1px solid #0002}.is-open .hd__nav{visibility:visible;opacity:1;transform:none}
+@media(max-width:1330px){.hd__nav{position:fixed;inset:64px 0 0;z-index:60;background:var(--hd,#fff);flex-direction:column;align-items:flex-start;padding:24px;visibility:hidden;opacity:0;transform:translateY(-10px);transition:.3s;overflow:auto}.hd__nav ul{flex-direction:column;gap:0;width:100%;font-size:1.06rem}.hd__nav li{border-bottom:1px solid #0002}.is-open .hd__nav{visibility:visible;opacity:1;transform:none}
 .hd__menu{display:grid;place-items:center;width:48px;height:48px;position:relative;align-content:end}.hd__menu b{font-size:.6rem;line-height:1.4}.hd__menu span{position:absolute;left:12px;right:12px;height:2px;background:currentColor;top:13px;transition:.3s}.hd__menu span+span{top:22px}.is-open .hd__menu span{top:18px;rotate:45deg}.is-open .hd__menu span+span{rotate:-45deg}}
 @media(max-width:760px){.hd__line,.hd__cta{display:none!important}}
 /* 下の固定バー（スマホ） */
@@ -83,3 +83,4 @@ a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;paddi
 /* かぎかっこの前後のあきを詰める */
 .fv__c .sp:first-child i:first-child{margin-left:-.46em}
 .fv__c .sp:first-child i:nth-child(6){margin-right:-.4em}
+@media(min-width:1331px){.hd__nav a{white-space:nowrap}}
